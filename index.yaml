@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  m3appchart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-03-18T08:04:48.6907047+05:30"
+    description: Created the app chart and will store it in helm repository
+    digest: 9727372378319b04f2118277cd98dfb63ac81e3b8c515cc8992b0e9c13907da0
+    name: m3appchart
+    type: application
+    urls:
+    - m3appchart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-18T08:04:48.6495788+05:30"
